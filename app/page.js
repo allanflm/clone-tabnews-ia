@@ -44,6 +44,7 @@ export default function Home() {
       >
         <TotalDeConteudos />
       </Suspense>
+      <a href="/">Página inicial</a>
       <a href="https://www.tabnews.com.br">Acesse o TabNews oficial</a>
     </main>
   );
